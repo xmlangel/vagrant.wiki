@@ -8,7 +8,9 @@ $ git clone https://github.com/ryuzee/sahara.git
 # 확인
 ```
 $ vagrant plugin list
-sahara ( 0.0.15 )
+sahara (0.0.17)
+vagrant-berkshelf (5.1.1)
+vagrant-share (1.1.6, system)
 ```
 
 # sandbox 모드 시작 
