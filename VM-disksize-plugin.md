@@ -1,6 +1,6 @@
 생성시 디스크 사이즈설정
 
-https://github.com/sprotheroe/vagrant-disksize
+    vagrant plugin install vagrant-disksize
 
     
     Vagrant.configure('2') do |config|
@@ -9,3 +9,5 @@ https://github.com/sprotheroe/vagrant-disksize
     end
 
     
+참고
+https://github.com/sprotheroe/vagrant-disksize
