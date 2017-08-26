@@ -33,3 +33,10 @@ $ vagrant sandbox off
 ```
 $ vagrant sandbox status
 ```
+
+# Windows Git bash 에서 하려면 ruby 설치하고, bundler 를 설치해준후 한다.
+1. https://rubyinstaller.org/downloads/ 설치
+
+2. gem install bundler
+
+
